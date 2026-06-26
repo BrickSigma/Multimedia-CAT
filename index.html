@@ -11,9 +11,13 @@
 
 <body>
     <h1>Save Our Wildlife</h1>
-    <video controls width="720">
+    <video controls width="720" id="video-controller">
         <source src="./wildlife.mp4" type="video/mp4" />
     </video>
+    <div>
+        <button onclick="hide_video()">Hide Video</button>
+        <button onclick="play_video()">Play Video</button>
+    </div>
     <p>
         World Animal Day falls on 4 October annually and it is the time of the year when people unite to show their love
         for domesticated and wild animals. It is undeniable that both domesticated animals and wildlife play a vital
@@ -24,5 +28,5 @@
         wildlife, save our forests and save ourselves.
     </p>
 </body>
-
+<script src="main.js"></script>
 </html>
